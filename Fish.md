@@ -9,13 +9,21 @@
 
 4. `git remote add origin https://github.com/Crime481/OmuStation.git` - adds the fork you cloned to the remotes list marked as origin
 
-5. `git remote add upstream https://github.com/ProjectOmu/OmuStation.git` - adds the repository that has been cloned to the remotes list marked as upstream (basically where the updates actually come from, then crime clicks sync fork)
+5. `git remote add upstream https://github.com/ProjectOmu/OmuStation.git` - adds the repository that has been cloned to the remotes list marked as upstream (basically where the updates actually come from, then crime clicks sync fork. "X commits behind (upstream)" means sync needed because something new got added
 
 6. `dotnet build --configuration Release` - builds the server using .NET 10, i THINK you gotta rebuild the server with every update and change
 
-# updates n stuff
+# updates
 `git pull origin master` - pulls update from origin (the fork you cloned) to master branch (the main one)
 
+# stuff
 `git status` - checks if you got any changes that arent synced with origin
+
+`git remote` - lists remotes
+`git remote add <name> <url>` - adds a new remote
+`git remote rename <old name> <new name>` - renames a remote
+`git remote remove <name>` - removes an existing remote
+`git remote get-url <name>` - gets url for specified remote
+`git remote set-url <name>` - sets a new url for specified remote
 
 # if you need more help dm crime
